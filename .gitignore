@@ -1,0 +1,4 @@
+# local ignores - loic-leclercq
+target/
+tmp/
+.direnv/
